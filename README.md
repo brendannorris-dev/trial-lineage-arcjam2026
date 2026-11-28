@@ -1,7 +1,9 @@
 # TRIAL: LINEAGE - Narrative & Systems Design Case Study
 
 **Play in Browser:** https://norrisbrendan.itch.io/trial-lineage
+
 **Design Document**: 
+
 **Game Jam**: Arcjam 2026 (Solo 72 Hour Submission) - **Engine**: Arcweave (HTML5)
 
 ## Overview
