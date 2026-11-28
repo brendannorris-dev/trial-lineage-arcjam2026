@@ -2,7 +2,7 @@
 
 **Play in Browser:** https://norrisbrendan.itch.io/trial-lineage
 
-**Design Document**: 
+**Design Document**: [View Case Study (PDF)](./TRIAL_LINEAGE_Case_Study.pdf)
 
 **Game Jam**: Arcjam 2026 (Solo 72 Hour Submission) - **Engine**: Arcweave (HTML5)
 
