@@ -14,4 +14,4 @@ TRIAL: LINEAGE is a 10-15 minute social deduction and strategy visual novel. Fou
 - **Multi-Faceted NPC State Logic**: Decision trees for **Felix**, **Celeste**, and **Terra** dynamically shift token allocation depending on the current state of the game, as well as adjusting to Player influence.
 - **State-Reactive Dialogue**: Branching logic during conversations adapt to Player choices and NPC behaviors across four distinct endings.
 
-<img width="315" height="250" alt="image" src="https://github.com/user-attachments/assets/d25eee1d-d651-471d-969c-44c05b6c12fb" />
+![TRIAL: LINEAGE Arcweave Node Graph](assets/Arcweave_Diagram.png)
