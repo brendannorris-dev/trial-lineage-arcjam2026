@@ -4,6 +4,8 @@
 
 **Design Document**: [View Case Study (PDF)](./TRIAL_LINEAGE_Case_Study.pdf)
 
+**Branching Dialogue Sample**: [View State Sample (Markdown)](./branching-dialogue-sample.md)
+
 **Game Jam**: Arcjam 2026 (Solo 72 Hour Submission) - **Engine**: Arcweave (HTML5)
 
 ## Overview
