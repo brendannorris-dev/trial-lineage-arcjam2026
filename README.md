@@ -6,7 +6,8 @@
 
 **Branching Dialogue Sample**: [View State Sample (Markdown)](./branching-dialogue-sample.md)
 
-**Game Jam**: Arcjam 2026 (Solo 72 Hour Submission) - **Engine**: Arcweave (HTML5)
+**Game Jam**: Arcjam 2026 (Solo 72 Hour Submission), #3 Ranked in Gameplay
+**Engine**: Arcweave (HTML5)
 
 ## Overview
 TRIAL: LINEAGE is a 10-15 minute social deduction and strategy visual novel. Four heirs from elite families compete in a three-round token allocation game. Players talk with other heirs, figure out their strategies, and influence NPC behavior to avoid placing last.
