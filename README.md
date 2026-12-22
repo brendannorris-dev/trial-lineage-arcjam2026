@@ -6,7 +6,7 @@
 
 **Branching Dialogue Sample**: [View State Sample (Markdown)](./branching-dialogue-sample.md)
 
-**Game Jam**: Arcjam 2026 (Solo 72 Hour Submission), #3 Ranked in Gameplay
+**Game Jam**: Arcjam 2026 (Solo 72 Hour Submission), #3 Ranked in Gameplay  
 **Engine**: Arcweave (HTML5)
 
 ## Overview
