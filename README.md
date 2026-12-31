@@ -33,7 +33,7 @@ Players are initially ranked on the number of tokens that they receive. Ties for
 | --- | --- | --- | --- | --- |
 | **Felix** | *Hothead, Cocky* | Keeps all 3 tokens for himself, likely initiating greed | Tilts if in last place. Gives 3 tokens to second-to-last place/tied for last | Retains his previous round behavior. Can be influenced if in last to split his tokens → 2 for himself, 1 for last place |
 | **Celeste** | *Altruistic, Shy* | Gives 1 token to Felix, Terra, and the Player | Retains her baseline 1/1/1 split. Afraid to place first and activate greed. | Panics if in last place, keeping all 3 tokens. If not in last, can be influenced to target Felix (easy) or Terra (hard) |
-| **Terra** | *Analytical, Cold* | Keeps 2 tokens for herself, gifting 1 to the Player | Adjusts her baseline strategy. Keeps 2 tokens, gifts 1 to the player in first place. Switches to the Player if they interact. | Breaks down if in last and targets second-to-last. If not in last, can be persuaded to target Felix or gift spare token to Player. |
+| **Terra** | *Analytical, Cold* | Keeps 2 tokens for herself, gifting 1 to the Player | Adjusts her baseline strategy. Keeps 2 tokens, gifts 1 to the player in first place. Switches to the Player if they interact. | Breaks down if in last and targets second-to-last. If not in last, can be persuaded to target Felix or gift spare token to Player. |  
 
 
 ![TRIAL: LINEAGE Arcweave Node Graph](assets/Arcweave_Diagram.png)
